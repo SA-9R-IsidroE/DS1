@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drill Sheet #1</title>
+    <style>
+        body {
+            background-color: #FF69B4;
+            font-family: Arial;
+            margin: 20px;
+        }
+        
+        h1 {
+            color: white;
+            text-align: center;
+        }
+        
+        .container {
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #4169E1;
+        }
+        
+        .title {
+            font-weight: bold;
+            font-size: 18px;
+            color: white;
+        }
+        
+        .description {
+            margin-top: 8px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Emergency needs</h1>
+    
+    <div class="container">
+        <div class="title">Emergency videos & food</div>
+        <div class="description">We share this to you to help the public</div>
+    </div>
+    
+    <div class="container">
+        <div class="title">First aid</div>
+        <div class="description">This is essential for people to get aid</div>
+    </div>
+    
+    <div class="container">
+        <div class="title">Emergency protocol</div>
+        <div class="description">People need to learn this because it can help them avoid danger</div>
+    </div>
+</body>
+</html>
